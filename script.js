@@ -15,7 +15,7 @@ document.addEventListener("keydown", control);
 document.getElementById("start").addEventListener("click", startGame);
 document.getElementById("restart").addEventListener("click", resetGame);
 
-function startGame() {
+function startGame() { 
   if (running) return;
   running = true;
   game = setInterval(draw, 120);
@@ -124,4 +124,5 @@ function draw() {
 }
 
 init();
+
 
