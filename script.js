@@ -6,7 +6,7 @@ let snake;
 let direction;
 let food; 
 let score;
-let game; 
+let game;  
 let running = false;
 
 const scoreEl = document.getElementById("score"); 
@@ -124,6 +124,7 @@ function draw() {
 }
 
 init();
+
 
 
 
