@@ -5,7 +5,7 @@ const box = 20;
 let snake;
 let direction;
 let food;   
-let score;
+let score; 
 let game;  
 let running = false;
 
@@ -124,6 +124,7 @@ function draw() {
 }
 
 init();
+
 
 
 
