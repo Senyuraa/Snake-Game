@@ -9,7 +9,7 @@ let score;
 let game;
 let running = false;
 
-const scoreEl = document.getElementById("score");
+const scoreEl = document.getElementById("score"); 
 
 document.addEventListener("keydown", control);
 document.getElementById("start").addEventListener("click", startGame);
@@ -124,3 +124,4 @@ function draw() {
 }
 
 init();
+
